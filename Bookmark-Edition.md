@@ -1,0 +1,14 @@
+### Bookmark Edition Changes
+
+ * Added wildcard search to Find/Replace dialogs
+ * Added help buttons `[?]` to the Find/Replace dialogs with quick syntax references
+ * Number of selected lines is displayed in the status bar
+ * Tweaked "Convert to Title Case"
+ * Find/Replace dialog will automatically be filled with clipboard content first time used
+
+### Keyboard shortcuts
+
+* `Ctrl+F2` — Bookmark current line
+* `F2` — Go to next bookmark
+* `Shift+F2` — Go to previous bookmark
+* `Alt+F2` — Clear all bookmarks
