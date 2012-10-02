@@ -1,7 +1,6 @@
 ### Notepad2 Modifications - Code Folding Usage Notes
 _(as retrieved from [this page] (http://code.kliu.org/misc/notepad2/folding.html))_
 
-
 ### Keyboard shortcuts
 
 * **`Ctrl+Shift+Alt+F`** — Enables or disables the code folding feature
