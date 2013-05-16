@@ -1,5 +1,5 @@
 ### Notepad2 Modifications - Code Folding Usage Notes
-_(as retrieved from [this page] (http://code.kliu.org/misc/notepad2/folding.html))_
+_(as retrieved from [this page](http://code.kliu.org/misc/notepad2/folding.html))_
 
 ### Keyboard shortcuts
 
