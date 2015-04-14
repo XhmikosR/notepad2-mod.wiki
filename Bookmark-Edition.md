@@ -8,7 +8,7 @@
 
 # Keyboard shortcuts
 
-* <kbd>Ctrl+F2<kbd> — Bookmark current line
-* <kbd>F2<kbd> — Go to next bookmark
-* <kbd>Shift+F2<kbd> — Go to previous bookmark
-* <kbd>Alt+F2<kbd> — Clear all bookmarks
+* <kbd>Ctrl+F2</kbd> - Bookmark current line
+* <kbd>F2</kbd> - Go to next bookmark
+* <kbd>Shift+F2</kbd> - Go to previous bookmark
+* <kbd>Alt+F2</kbd> - Clear all bookmarks
